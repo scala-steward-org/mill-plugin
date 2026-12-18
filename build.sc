@@ -121,7 +121,7 @@ trait PluginCross
     def ivyDeps = super.ivyDeps() ++ Seq(
       mvn"com.lihaoyi::mill-testkit:${config.millVersion}",
       config.millLibs,
-      mvn"org.scalameta::munit:1.3.6"
+      mvn"org.scalameta::munit:1.3.7"
     )
   }
 }
